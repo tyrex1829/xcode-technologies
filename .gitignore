@@ -1,0 +1,24 @@
+# Node / builds
+node_modules
+dist
+.next
+.turbo
+
+# Env
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.DS_Store
+.idea
+*.swp
+
+# Generated
+coverage
+*.tsbuildinfo

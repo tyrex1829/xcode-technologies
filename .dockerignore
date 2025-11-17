@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+*.tsbuildinfo
+.git
+.github
+.env
+.env.*
+.next
+dist
+coverage
